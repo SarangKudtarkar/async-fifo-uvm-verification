@@ -1,0 +1,8 @@
+`include "adv/fifo_phased_base.svh"
+`include "adv/fifo_runtime_phase_test.svh"
+`include "adv/fifo_default_seq_test.svh"
+`include "adv/fifo_layered_test.svh"
+`include "adv/fifo_tlm_test.svh"
+`include "adv/fifo_phase_jump_test.svh"
+`include "adv/fifo_heartbeat_test.svh"
+`include "adv/fifo_ral_backdoor_test.svh"

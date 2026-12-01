@@ -1,0 +1,10 @@
+xcelium.d/
+cov_work/
+logs/
+coverage/
+*.log
+*.key
+*.history
+*.shm/
+*.vcd
+*.bak
