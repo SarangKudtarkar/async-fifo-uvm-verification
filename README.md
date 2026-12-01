@@ -107,12 +107,16 @@ Fill this in from your own run before publishing.
 
 | Item | Result |
 |---|---|
-| Xcelium / UVM version | |
-| Regression (passed / total) | |
-| Assertion self-check | |
-| Heartbeat stall check | |
-| Covergroup coverage | |
+| UVM version |1.1d|
+| Regression (passed / total) |54/54|
+| Assertion self-check |PASS|
+| Heartbeat stall check |PASS |
+| Covergroup coverage | 98.63%|
 | Known coverage holes | |
+
+![Coverage metrics](Coverage_metrics.png)
+![Regression](Regression.png)
+![Run coverage](Run_coverage.png)
 
 ## Limits and next steps
 
