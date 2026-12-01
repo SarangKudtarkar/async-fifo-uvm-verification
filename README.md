@@ -118,6 +118,7 @@ Fill this in from your own run before publishing.
 ![Regression](Regression.png)
 ![Run coverage](Run_coverage.png)
 
+```
 mkdir -p logs
 
 xrun -64bit -sv -uvm \
@@ -128,7 +129,7 @@ xrun -64bit -sv -uvm \
 -gui \
 -input waves.tcl \
 -l logs/fifo_smoke_wave.log
-
+```
 ![Waveforms](Async_FIFO_waveforms.png)
 
 ## Limits and next steps
