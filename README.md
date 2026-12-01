@@ -118,6 +118,19 @@ Fill this in from your own run before publishing.
 ![Regression](Regression.png)
 ![Run coverage](Run_coverage.png)
 
+mkdir -p logs
+
+xrun -64bit -sv -uvm \
+-access +rwc \
+-f filelist.f \
+-top tb_top \
++UVM_TESTNAME=fifo_smoke_test \
+-gui \
+-input waves.tcl \
+-l logs/fifo_smoke_wave.log
+
+![Waveforms](Async_FIFO_waveforms.png)
+
 ## Limits and next steps
 
 - Simulation does not model metastability; this is not CDC sign-off.
